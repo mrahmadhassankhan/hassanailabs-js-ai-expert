@@ -1,0 +1,22 @@
+{
+  "name": "hassanailabs-js-ai-expert",
+  "version": "1.0.0",
+  "description": "Exercises for the free course JavaScript for AI: Expert",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "node exercises/check-all.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@js-temporal/polyfill": "0.5.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "ws": "8.23.4"
+  }
+}

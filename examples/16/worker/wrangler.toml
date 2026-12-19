@@ -1,0 +1,9 @@
+# Settings for wrangler, Cloudflare's command line tool.
+name = "ai-chat-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Settings that are not secret can go here. The API key is a secret, so it never goes in this file:
+# set it with "npx wrangler secret put GEMINI_API_KEY".
+[vars]
+APP_NAME = "AI chat"
